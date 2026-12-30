@@ -1,0 +1,8 @@
+App=zulqrnain 
+ App price=1200
+App=ZB Studio 
+ App price=100
+App=Meta AI 
+ App price=100
+App=ZB Bank limited 
+ App price=121222303838373374637911964838329937389

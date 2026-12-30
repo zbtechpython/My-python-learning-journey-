@@ -1,0 +1,7 @@
+Name Zain password  1234Name aa/n password  aaName aa 
+ password  aaName aa 
+ password  aaName qq 
+ password  qqName ww 
+ password  ww
+Name qq 
+ password  qq
